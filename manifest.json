@@ -1,2 +1,15 @@
-Capítulo 1 (1)
-　　<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/></head><body>{<br>&nbsp; "name": "Mariela",<br>&nbsp; "short_name": "Mariela",<br>&nbsp; "description": "Asistente personal",<br>&nbsp; "lang": "es",<br>&nbsp; "start_url": ".",<br>&nbsp; "scope": ".",<br>&nbsp; "display": "standalone",<br>&nbsp; "orientation": "portrait",<br>&nbsp; "background_color": "#0B0A0A",<br>&nbsp; "theme_color": "#0B0A0A",<br>&nbsp; "icons": [<br>&nbsp;&nbsp;&nbsp; { "src": "<a href="http://icon-192.png">icon-192.png</a>","sizes": "<a href="tel:192">192</a>x<a href="tel:192">192</a>", "type": "image/png", "purpose": "any" },<br>&nbsp;&nbsp;&nbsp; { "src": "<a href="http://icon-512.png">icon-512.png</a>", "sizes": "<a href="tel:512">512</a>x<a href="tel:512">512</a>", "type": "image/png", "purpose": "any" }<br>&nbsp; ]<br>}</body></html>
+{
+  "name": "Mariela",
+  "short_name": "Mariela",
+  "description": "Asistente personal",
+  "lang": "es",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B0A0A",
+  "theme_color": "#0B0A0A",
+  "icons": [
+    { "src": "rSflykSsICI-YV.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
